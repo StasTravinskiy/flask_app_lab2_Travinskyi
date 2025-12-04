@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="text-center mb-4">
+  <h1 class="display-4 page-title">{{ title }}</h1>
+  <img src="{{ url_for('static', filename='images/avatar.jpg') }}" alt="avatar" class="avatar my-3">
+</div>
+
+<div class="row justify-content-center">
+  <div class="col-lg-8">
+    <section class="mb-4">
+      <h2>Про себе</h2>
+      <p>Я — студент, який вивчає веброзробку та створює сучасні вебзастосунки з використанням Flask, React та Node.js.</p>
+    </section>
+
+    <section class="mb-4">
+      <h2>Освіта</h2>
+      <p>Карпатський національний університет, спеціальність — Програмна інженерія.</p>
+    </section>
+
+    <section class="mb-4">
+      <h2>Навички</h2>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Python, Flask</li>
+        <li>React, Git, Bootstrap</li>
+      </ul>
+    </section>
+
+    <section class="mb-4">
+      <h2>Технології</h2>
+      <p>Досвід роботи з SQLite, MongoDB, REST API, GitHub.</p>
+    </section>
+
+    <section class="mb-4">
+      <h2>Проекти</h2>
+      <p>Приклади моїх проєктів доступні на <a href="#">GitHub</a>.</p>
+    </section>
+  </div>
+</div>
+{% endblock %}
