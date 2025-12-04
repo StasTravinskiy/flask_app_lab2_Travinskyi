@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1 class="text-center mb-4">Резюме</h1>
+
+<div class="text-center mb-4">
+    <img src="{{ url_for('static', filename='images/avatar.jpg') }}"
+         alt="photo" class="rounded-circle" width="160">
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+
+        <h2>Про себе</h2>
+        <p>
+            Я — студент, який вивчає веброзробку та створює сучасні вебзастосунки
+            з використанням Flask, React та Node.js.
+        </p>
+
+        <h2>Освіта</h2>
+        <p>
+            Карпатський національний університет, спеціальність — Програмна інженерія.
+        </p>
+
+        <h2>Навички</h2>
+        <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Python, Flask</li>
+            <li>React, Git, Bootstrap</li>
+        </ul>
+
+        <h2>Технології</h2>
+        <p>Робота з базами даних SQLite, MongoDB, REST API, GitHub.</p>
+
+        <h2>Проєкти</h2>
+        <p>
+            Приклади моїх проєктів доступні на
+            <a href="https://github.com/StasTravinskiy/flask_app_lab2_Travinskyi" target="_blank">
+                GitHub
+            </a>.
+        </p>
+
+    </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+  <div class="col-md-3">
+    <ul class="nav flex-column">
+      <li class="nav-item"><a class="nav-link" href="{{ url_for('users.hi', name='John') }}">Привіт John</a></li>
+      <li class="nav-item"><a class="nav-link" href="{{ url_for('users.hi', name='Anna') }}">Привіт Anna</a></li>
+      <li class="nav-item"><a class="nav-link" href="{{ url_for('main.resume') }}">До резюме</a></li>
+    </ul>
+  </div>
+
+  <div class="col-md-9">
+    <h1>{{ name.upper() }}</h1>
+    <p>Вік: {{ age }}</p>
+    <p>Це сторінка привітання для {{ name }} у Blueprint users.</p>
+  </div>
+</div>
+{% endblock %}
