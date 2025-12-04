@@ -1,44 +1,46 @@
 {% extends "base.html" %}
 {% block content %}
+
+<h1 class="text-center mb-4">Резюме</h1>
+
 <div class="text-center mb-4">
-  <h1 class="display-4 page-title">{{ title }}</h1>
-  <img src="{{ url_for('static', filename='images/avatar.jpg') }}" alt="avatar" class="avatar my-3">
+    <img src="{{ url_for('static', filename='images/avatar.jpg') }}"
+         alt="photo" class="rounded-circle" width="160">
 </div>
 
 <div class="row justify-content-center">
-  <div class="col-lg-8">
-    <section class="mb-4">
-      <h2>Про себе</h2>
-      <p>Я — студент, який вивчає веброзробку та створює сучасні вебзастосунки з використанням Flask, React та Node.js.</p>
-    </section>
+    <div class="col-md-8">
 
-    <section class="mb-4">
-      <h2>Освіта</h2>
-      <p>Карпатський національний університет, спеціальність — Програмна інженерія.</p>
-    </section>
+        <h2>Про себе</h2>
+        <p>
+            Я — студент, який вивчає веброзробку та створює сучасні вебзастосунки
+            з використанням Flask, React та Node.js.
+        </p>
 
-    <section class="mb-4">
-      <h2>Навички</h2>
-      <ul>
-        <li>HTML, CSS, JavaScript</li>
-        <li>Python, Flask</li>
-        <li>React, Git, Bootstrap</li>
-      </ul>
-    </section>
+        <h2>Освіта</h2>
+        <p>
+            Карпатський національний університет, спеціальність — Програмна інженерія.
+        </p>
 
-    <section class="mb-4">
-      <h2>Технології</h2>
-      <p>Досвід роботи з SQLite, MongoDB, REST API, GitHub.</p>
-    </section>
+        <h2>Навички</h2>
+        <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Python, Flask</li>
+            <li>React, Git, Bootstrap</li>
+        </ul>
 
- <section class="mb-4">
-  <h2>Проекти</h2>
-  <p>
-    Приклади моїх проєктів доступні на
-    <a href="https://github.com/StasTravinskiy/flask_app_lab2_Travinskyi" target="_blank">
-      GitHub
-    </a>.
-  </p>
-</section>
+        <h2>Технології</h2>
+        <p>Робота з базами даних SQLite, MongoDB, REST API, GitHub.</p>
+
+        <h2>Проєкти</h2>
+        <p>
+            Приклади моїх проєктів доступні на
+            <a href="https://github.com/StasTravinskiy/flask_app_lab2_Travinskyi" target="_blank">
+                GitHub
+            </a>.
+        </p>
+
+    </div>
+</div>
 
 {% endblock %}

@@ -1,31 +1,34 @@
 {% extends "base.html" %}
 {% block content %}
+
+<h1 class="mb-4 text-center">Контакти</h1>
+
 <div class="row justify-content-center">
-  <div class="col-lg-6">
-    <h1 class="mb-4">{{ title }}</h1>
+    <div class="col-md-6">
 
-    {% if submitted %}
-      <div class="alert alert-success">Дякуємо! Повідомлення отримано (заглушка).</div>
-    {% endif %}
+        <div class="card shadow-sm">
+            <div class="card-body">
 
-    <form method="post" novalidate>
-      <div class="mb-3">
-        <label for="name" class="form-label">Ім'я</label>
-        <input id="name" name="name" class="form-control" required>
-      </div>
+                <h5>Email:</h5>
+                <p>travinskyi@example.com</p>
 
-      <div class="mb-3">
-        <label for="email" class="form-label">Email</label>
-        <input id="email" name="email" type="email" class="form-control" required>
-      </div>
+                <h5>Telegram:</h5>
+                <p>@travinskyi</p>
 
-      <div class="mb-3">
-        <label for="message" class="form-label">Повідомлення</label>
-        <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
-      </div>
+                <h5>GitHub:</h5>
+                <p>
+                    <a href="https://github.com/StasTravinskiy" target="_blank">
+                        github.com/StasTravinskiy
+                    </a>
+                </p>
 
-      <button class="btn btn-primary">Надіслати</button>
-    </form>
-  </div>
+                <h5>Локація:</h5>
+                <p>Івано-Франківськ, Україна</p>
+
+            </div>
+        </div>
+
+    </div>
 </div>
+
 {% endblock %}
